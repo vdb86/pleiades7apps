@@ -1,289 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pleiades7Apps</title>
-    <meta name="description" content="Privacy-first Android apps by an independent developer. No ads, no trackers, no accounts.">
-
-<style>
-    :root {
-        --bg: #ffffff;
-        --text: #222;
-        --muted: #555;
-        --soft: #666;
-        --card: #f6f8fb;
-        --border: #e3e7ee;
-        --link: #1a73e8;
-    }
-
-    @media (prefers-color-scheme: dark) {
-        :root {
-            --bg: #121417;
-            --text: #e8eaed;
-            --muted: #b0b4ba;
-            --soft: #9aa0a6;
-            --card: #1c1f24;
-            --border: #2c3038;
-            --link: #8ab4f8;
-        }
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-        font-family: Arial, sans-serif;
-        max-width: 860px;
-        margin: 40px auto;
-        padding: 20px;
-        line-height: 1.6;
-        text-align: center;
-        color: var(--text);
-        background: var(--bg);
-    }
-
-    .logo {
-        display: block;
-        margin: 0 auto 20px auto;
-        max-width: 220px;
-        width: 100%;
-        height: auto;
-    }
-
-    h1 { margin-bottom: 10px; }
-
-    h2 { margin-top: 48px; }
-
-    .subtitle {
-        color: var(--muted);
-        font-size: 1.1rem;
-        max-width: 600px;
-        margin: 0 auto 20px auto;
-    }
-
-    .dedication {
-        font-style: italic;
-        color: var(--soft);
-        margin-bottom: 30px;
-    }
-
-    /* ---- Promises ---- */
-    .promises {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-        gap: 14px;
-        text-align: left;
-        margin-top: 20px;
-    }
-
-    .promise {
-        background: var(--card);
-        border: 1px solid var(--border);
-        border-radius: 12px;
-        padding: 16px 18px;
-    }
-
-    .promise strong {
-        display: block;
-        margin-bottom: 4px;
-    }
-
-    .promise span {
-        color: var(--muted);
-        font-size: 0.95rem;
-    }
-
-    /* ---- Apps ---- */
-    .apps {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-        gap: 16px;
-        text-align: left;
-        margin-top: 20px;
-    }
-
-    .app {
-        display: flex;
-        gap: 14px;
-        align-items: flex-start;
-        background: var(--card);
-        border: 1px solid var(--border);
-        border-radius: 14px;
-        padding: 16px;
-        color: var(--text);
-        transition: transform 0.15s ease, border-color 0.15s ease;
-    }
-
-    .app:hover {
-        text-decoration: none;
-        transform: translateY(-2px);
-        border-color: var(--link);
-    }
-
-    .app img {
-        width: 64px;
-        height: 64px;
-        border-radius: 16px;
-        flex-shrink: 0;
-    }
-
-    .app h3 {
-        margin: 0 0 4px 0;
-        font-size: 1.05rem;
-    }
-
-    .app p {
-        margin: 0 0 8px 0;
-        color: var(--muted);
-        font-size: 0.93rem;
-    }
-
-    .app .get {
-        color: var(--link);
-        font-size: 0.9rem;
-        font-weight: bold;
-    }
-
-    /* ---- Links ---- */
-    ul {
-        list-style: none;
-        padding: 0;
-    }
-
-    li { margin: 12px 0; }
-
-    a {
-        text-decoration: none;
-        color: var(--link);
-    }
-
-    a:hover { text-decoration: underline; }
-
-    footer {
-        margin-top: 48px;
-        color: var(--soft);
-        font-size: 0.85rem;
-    }
-</style>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pleiades7Apps: private Android apps by one developer</title>
+<meta name="description" content="Independent Android apps with no ads, trackers or accounts. Bottom notifications, Omnideck, Cordless, Open with and Phial.">
+<link rel="canonical" href="https://pleiades7.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pleiades7Apps: private Android apps by one developer">
+<meta property="og:description" content="Independent Android apps with no ads, trackers or accounts. Bottom notifications, Omnideck, Cordless, Open with and Phial.">
+<meta property="og:url" content="https://pleiades7.com/">
+<meta property="og:image" content="https://pleiades7.com/images/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1536">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon.png" type="image/png" sizes="48x48">
+<link rel="preload" href="assets/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
 </head>
-
 <body>
-
-<img src="images/Plejade.png" alt="Pleiades7Apps Logo" class="logo">
-
-<h1>Pleiades7Apps</h1>
-
-<p class="subtitle">
-    Independent Android apps, built by one developer, that respect your privacy.
-    No ads, trackers, or accounts. Your data stays on your phone.
-</p>
-
-<p class="dedication">
-    Dedicated to my wife Ana and my son Mihajlo.
-</p>
-
-<p>
-    <a href="https://www.youtube.com/@Pleiades7Apps" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align: -4px; margin-right: 6px; fill: #FF0000;"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.5 15.9V8.1L16 12l-6.5 3.9z"/></svg>YouTube Channel</a>
-</p>
-
-<h2>What every app promises</h2>
-
-<div class="promises">
-    <div class="promise">
-        <strong>Private by design</strong>
-        <span>No account, sign-up or login. No ads, trackers or analytics building a profile of you.</span>
-    </div>
-    <div class="promise">
-        <strong>Your data stays yours</strong>
-        <span>Everything is stored on your device. Backups are a simple file that only you control, with no cloud sync.</span>
-    </div>
-    <div class="promise">
-        <strong>Only the permissions needed</strong>
-        <span>Every request is explained in plain language. Optional permissions stay optional.</span>
-    </div>
-    <div class="promise">
-        <strong>Fair pricing</strong>
-        <span>Free versions that are useful on their own. Pro upgrades are a one-time purchase. No subscriptions.</span>
-    </div>
-    <div class="promise">
-        <strong>Made for everyone</strong>
-        <span>Available in 50 languages, from Arabic to Zulu.</span>
-    </div>
-    <div class="promise">
-        <strong>Made by a person</strong>
-        <span>One developer, no marketing budget. I read every piece of feedback myself.</span>
-    </div>
-</div>
-
-<h2>Apps</h2>
-
-<div class="apps">
-    <a class="app" href="https://play.google.com/store/apps/details?id=com.bottomnotifications.app" target="_blank" rel="noopener">
-        <img src="images/apps/bottom-notifications.png" alt="">
-        <div>
-            <h3>Bottom notifications</h3>
-            <p>Notifications where your thumb is, plus an on-device rules engine to silence, digest and automate them.</p>
-            <span class="get">Get it on Google Play</span>
-        </div>
-    </a>
-	
-    <a class="app" href="https://play.google.com/store/apps/details?id=com.omnideck.app" target="_blank" rel="noopener">
-        <img src="images/apps/omnideck.png" alt="">
-        <div>
-            <h3>Omnideck</h3>
-            <p>Your whole phone, one swipe away. A floating edge launcher for apps, shortcuts, widgets and contacts.</p>
-            <span class="get">Get it on Google Play</span>
-        </div>
-    </a>
-
-    <a class="app" href="https://play.google.com/store/apps/details?id=com.cordless.app" target="_blank" rel="noopener">
-        <img src="images/apps/cordless.png" alt="">
-        <div>
-            <h3>Cordless</h3>
-            <p>Turn your phone into a Bluetooth keyboard, touchpad, media remote, presenter and gamepad. Nothing to install on the other device.</p>
-            <span class="get">Get it on Google Play</span>
-        </div>
-    </a>
-
-    <a class="app" href="https://play.google.com/store/apps/details?id=com.openwith.app" target="_blank" rel="noopener">
-        <img src="images/apps/open-with.png" alt="">
-        <div>
-            <h3>Open with</h3>
-            <p>Choose which app opens every link, file and share. Pick each time from a small chooser, or set rules once and let it happen.</p>
-            <span class="get">Get it on Google Play</span>
-        </div>
-    </a>
-
-    <a class="app" href="https://play.google.com/store/apps/details?id=com.phial.app" target="_blank" rel="noopener">
-        <img src="images/apps/phial.png" alt="">
-        <div>
-            <h3>Phial</h3>
-            <p>A screen torch that works from the lock screen. Flick your phone twice for light. No internet access at all.</p>
-            <span class="get">Get it on Google Play</span>
-        </div>
-    </a>
-
-    <a class="app" href="https://play.google.com/store/apps/details?id=com.urlrouter.app" target="_blank" rel="noopener">
-        <img src="images/apps/urlrouter.png" alt="">
-        <div>
-            <h3>URL Router</h3>
-            <p>Every link opens in the right browser, automatically, based on rules you set.</p>
-            <span class="get">Get it on Google Play</span>
-        </div>
-    </a>
-</div>
-
-<h2>Privacy Policies</h2>
-
-<ul>
-    <li><a href="privacy/free.html">Privacy Policy - Free Applications</a></li>
-    <li><a href="privacy/paid.html">Privacy Policy - Paid &amp; Freemium Applications</a></li>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<a class="brand" href="index.html"><svg class="mark" viewBox="20 190 1000 560" aria-hidden="true"><circle cx="894" cy="264" r="34" class="dim"/><circle cx="745" cy="344" r="34" class="dim"/><circle cx="948" cy="459" r="34" class="dim"/><circle cx="93" cy="504" r="34" class="dim"/><circle cx="355" cy="508" r="34" class="dim"/><circle cx="881" cy="577" r="34" class="dim"/><circle cx="553" cy="675" r="34" class="dim"/></svg><span>Pleiades7Apps</span></a>
+<nav aria-label="Main"><a href="index.html#apps">Apps</a><a href="privacy/index.html">Privacy</a><a href="support.html">Support</a><a href="about.html">About</a></nav>
+</header>
+<main id="main">
+<section class="sky">
+<div class="skytext"><h1>Android apps that mind their own business</h1>
+<p>Built by one independent developer, with no ads, trackers or accounts. Your data stays on your phone.</p></div>
+<nav class="stars" aria-label="Apps and pages as stars">
+<a class="star" href="bottom-notifications.html" style="--x:53.35%;--y:85.00%;--accent:#45d6cf"><i></i><span>Bottom notifications</span></a>
+<a class="star" href="omnideck.html" style="--x:6.00%;--y:54.21%;--accent:#35c3ea"><i></i><span>Omnideck</span></a>
+<a class="star" href="cordless.html" style="--x:32.97%;--y:54.93%;--accent:#6fe3b4"><i></i><span>Cordless</span></a>
+<a class="star" href="open-with.html" style="--x:73.11%;--y:25.40%;--accent:#7da8ff"><i></i><span>Open with</span></a>
+<a class="star" href="phial.html" style="--x:88.44%;--y:11.00%;--accent:#dbe5ff"><i></i><span>Phial</span></a>
+<a class="star minor" href="privacy/index.html" style="--x:94.00%;--y:46.11%"><i></i><span>Privacy</span></a>
+<a class="star minor" href="about.html" style="--x:87.10%;--y:67.36%"><i></i><span>About</span></a>
+</nav>
+</section>
+<section class="wrap" id="apps"><h2>The apps</h2>
+<ul class="apps"><li style="--accent:#45d6cf"><img src="images/apps/bottom-notifications.png" alt="" width="88" height="88"><div><h3><a href="bottom-notifications.html">Bottom notifications</a></h3><p>A notification shade at the bottom of the screen, plus rules that silence, hold and sort notifications for you.</p></div><a class="quiet" href="https://play.google.com/store/apps/details?id=com.bottomnotifications.app" aria-label="Bottom notifications on Google Play">Google Play</a></li>
+<li style="--accent:#35c3ea"><img src="images/apps/omnideck.png" alt="" width="88" height="88"><div><h3><a href="omnideck.html">Omnideck</a></h3><p>A floating launcher on the edge of your screen for apps, widgets, contacts, shortcuts and more.</p></div><a class="quiet" href="https://play.google.com/store/apps/details?id=com.omnideck.app" aria-label="Omnideck on Google Play">Google Play</a></li>
+<li style="--accent:#6fe3b4"><img src="images/apps/cordless.png" alt="" width="88" height="88"><div><h3><a href="cordless.html">Cordless</a></h3><p>Turns your phone into a Bluetooth keyboard, touchpad, media remote, presenter and gamepad.</p></div><a class="quiet" href="https://play.google.com/store/apps/details?id=com.cordless.app" aria-label="Cordless on Google Play">Google Play</a></li>
+<li style="--accent:#7da8ff"><img src="images/apps/open-with.png" alt="" width="88" height="88"><div><h3><a href="open-with.html">Open with</a></h3><p>A small chooser for links, files and shares, with rules that open things in the right app by themselves.</p></div><a class="quiet" href="https://play.google.com/store/apps/details?id=com.openwith.app" aria-label="Open with on Google Play">Google Play</a></li>
+<li style="--accent:#dbe5ff"><img src="images/apps/phial.png" alt="" width="88" height="88"><div><h3><a href="phial.html">Phial</a></h3><p>Turns your screen into a light. Flick the phone twice and it’s on, without unlocking.</p></div><a class="quiet" href="https://play.google.com/store/apps/details?id=com.phial.app" aria-label="Phial on Google Play">Google Play</a></li>
 </ul>
-
-<footer>
-    © 2026 Pleiades7Apps
+</section>
+<section class="wrap" id="promises"><h2>What you can count on</h2><dl class="promises"><div><dt>No accounts, ads or trackers</dt><dd>You never sign up or log in, and no analytics build a profile of you.</dd></div><div><dt>Your data stays on your phone</dt><dd>There’s no cloud sync. If an app can go online for a feature, its privacy policy says exactly when.</dd></div><div><dt>Only the permissions needed</dt><dd>Each request is explained in plain language, and the optional ones stay optional.</dd></div><div><dt>Pay once, or not at all</dt><dd>The free versions are useful on their own. Pro is a one-time purchase, never a subscription.</dd></div><div><dt>In your language</dt><dd>Bottom notifications, Omnideck, Cordless and Open with each speak 50 languages, from Arabic to Zulu.</dd></div><div><dt>Made by one person</dt><dd>There’s no marketing budget, and I read every piece of feedback myself.</dd></div></dl></section>
+</main>
+<footer class="foot">
+<div class="wrap">
+<div><p class="footname">Pleiades7Apps</p><p>Dedicated to my wife Ana and my son Mihajlo.</p></div>
+<ul><li><a href="bottom-notifications.html">Bottom notifications</a></li><li><a href="omnideck.html">Omnideck</a></li><li><a href="cordless.html">Cordless</a></li><li><a href="open-with.html">Open with</a></li><li><a href="phial.html">Phial</a></li></ul>
+<ul><li><a href="support.html">Support</a></li><li><a href="privacy/index.html">Privacy</a></li><li><a href="about.html">About</a></li></ul>
+<ul><li><a href="mailto:info@pleiades7.com">info@pleiades7.com</a></li><li><a href="https://www.youtube.com/@Pleiades7Apps">YouTube</a></li><li><a href="https://github.com/vdb86">GitHub</a></li></ul>
+<p class="legal">© 2026 Pleiades7Apps. Google Play and Android are trademarks of Google LLC.</p>
+</div>
 </footer>
-
 </body>
 </html>

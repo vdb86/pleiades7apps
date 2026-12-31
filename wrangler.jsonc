@@ -1,0 +1,9 @@
+{
+  // Tells Cloudflare to publish this folder and to show 404.html for missing pages.
+  "name": "pleiades7apps",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}
