@@ -75,6 +75,7 @@ dt{font-weight:650;font-stretch:106%}dd{margin:.3rem 0 0;color:var(--soft)}
 /* Text pages */
 .text{max-width:760px;padding-block:clamp(2rem,6vw,4rem)}
 .text h1{font-size:clamp(2rem,4.6vw,3rem);margin-bottom:1.2rem}
+.me{float:right;width:clamp(104px,24%,180px);height:auto;border-radius:22px;margin:.4rem 0 1rem clamp(18px,4vw,36px)}
 .text h2{font-size:1.4rem;margin:2.6rem 0 .8rem}
 .text ul:not([class]){padding-left:1.2rem}.text ul:not([class]) li{margin-bottom:.5rem}
 .updated{color:var(--soft)}
