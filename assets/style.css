@@ -85,6 +85,8 @@ dt{font-weight:650;font-stretch:106%}dd{margin:.3rem 0 0;color:var(--soft)}
 .foot .wrap{padding-block:3rem;display:grid;grid-template-columns:2fr 1.3fr 1fr 1.3fr;gap:2rem}
 .foot a{color:var(--soft);text-decoration:none;display:inline-block;padding-block:4px}.foot a:hover{color:#fff;text-decoration:underline}
 .footname{color:var(--ink);font-weight:650;font-stretch:112%;margin:0 0 .3rem}.legal{grid-column:1/-1;margin:0;font-size:.9rem}
+/* Wide screens: the whole constellation sits 40px higher, so the name of the lowest star stays in view. Same shape as the logo */
+@media(min-width:861px){.sky{margin-bottom:-40px}.star{top:calc(var(--y) - 40px)}.skytext{top:0}.skytext p{margin-top:1rem}}
 @media(max-width:860px){
 .sky{height:auto;padding:24px 24px 0}.skytext{position:static;width:auto}
 .stars{position:relative;height:52vw;margin-top:1rem}.star{width:44px;margin:-22px 0 0 -22px;pointer-events:none}.star span{display:none}
